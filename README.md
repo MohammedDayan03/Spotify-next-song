@@ -20,7 +20,7 @@ This notebook explores a Spotify dataset to predict listening behavior based on 
 
 ### 5. Final Results
 - **Best Model**: Random Forest Classifier
-- **Best Accuracy**: **0.8881**
+- **Best Accuracy**: **0.9892**
 - **Best Parameters**: `n_estimators = 91`, `max_depth = 27`
 
 ---
